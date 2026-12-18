@@ -1,0 +1,11 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Futebol 2D PRO",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "josecarloscavalcantern-gif.github",
+  "start_url": "/",
+  "theme_color": "#06150d"
+}
